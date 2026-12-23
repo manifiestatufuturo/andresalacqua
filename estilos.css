@@ -132,7 +132,8 @@ html{scroll-padding-top:6rem}
 .author-title span{display:block;white-space:nowrap}
 .welcome-copy{min-width:0}
 .welcome-label{color:var(--orange-ink);text-transform:uppercase;letter-spacing:.22em}
-.welcome-ornament{display:flex;align-items:center;gap:.7em;color:var(--orange);width:min(100%,21rem);margin:.65rem 0 .8rem;font-size:1.55rem;line-height:1}
+.author-lockup{width:fit-content;max-width:100%}
+.welcome-ornament{display:flex;align-items:center;gap:.7em;color:var(--orange);width:90%;margin:.65rem 0 .8rem;font-size:1.55rem;line-height:1}
 .welcome-ornament::before,.welcome-ornament::after{content:"";height:2px;flex:1;background:currentColor}
 .hero .editorial-lead{font-family:var(--editorial);font-style:italic;font-weight:600}
 /* El dorado se conserva en la firma y los detalles secundarios. */
